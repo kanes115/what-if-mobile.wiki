@@ -6,6 +6,7 @@
   * Starts with capital letter
   * Does not end with a full period
   * Is formed so that it says what it will do after applying, eg. `Add timestamps to messages`. One can write them as if they were finishing a sentence: `This commit will...`.
+* One can't merge they own PRs
 
 ## Catalog structure
 * Each component in seperate catalog
