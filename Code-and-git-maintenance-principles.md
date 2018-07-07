@@ -7,6 +7,9 @@
   * Does not end with a full period
   * Is formed so that it says what it will do after applying, eg. `Add timestamps to messages`. One can write them as if they were finishing a sentence: `This commit will...`.
 * One can't merge they own PRs
+* "50/72" rule - The first line of your commit message must be maximum 50 characters long. No more, and (ideally), no less. Leave a blank line. Start writing your description. The description can be as verbose as it suits you. Each line in your description should though wrap at the 72nd mark.
+
+
 
 ## Catalog structure
 * Each component in seperate catalog
