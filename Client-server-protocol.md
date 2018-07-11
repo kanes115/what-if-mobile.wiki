@@ -1,5 +1,14 @@
 # Rest
 <<swagger link here>>
+Each request needs a header "authorization: Bearer <<token_here>>"
+
+## Paths
+GET `/` - phoenix app logo
+GET `/test` - returns `{"test" => "ok"}`
+GET `/games` - 
+GET `/game/:game_id`
+POST `/display-name`, payload: `{"name" => <<name>>}`
+
 # Phoenix Channel
 
 ## Lobby
